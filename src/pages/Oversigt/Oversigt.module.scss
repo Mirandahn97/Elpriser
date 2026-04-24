@@ -1,0 +1,42 @@
+@use '../../style/globals.scss' as globals;
+
+h1{
+    color: globals.$color_white;
+    justify-self: center;
+}
+
+.CirclePriceStyle{
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+
+}
+.containerStyle {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 10px;
+    margin: 1rem;
+    background-color: globals.$color_black;
+    border-radius: 10px;
+   
+
+}
+
+.timeStyle {
+    color: globals.$color_white;
+    padding: 5px;
+    margin-left: 2rem;
+}
+
+.priceStyle {
+    color: globals.$color_white;
+    padding: 5px;
+    justify-self: end;
+    margin-right: 2rem;
+}
+
+@media (min-width: globals.$media_breakpoint) {
+    .desktopGearDiv {
+        display: none;
+    }
+}
+

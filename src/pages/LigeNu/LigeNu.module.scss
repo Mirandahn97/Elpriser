@@ -1,0 +1,29 @@
+@use '../../style/globals.scss' as globals;
+
+@media (max-width: globals.$media_breakpoint) {
+    .desktopDisplay {
+        display: none;
+}
+
+    .mobileDisplay {
+        height: calc(100vh - 50px);
+        max-height: calc(100vh - 50px);
+    }
+}
+
+@media (min-width: globals.$media_breakpoint) {
+    .mobileDisplay {
+        display: none;
+    }
+
+    .desktopDisplay {
+        display: flex;
+        flex-grow: 1;
+        gap: 50px;
+        margin: 0 10%;
+        > div {
+            flex-grow: 1;
+        }
+    }
+}
+

@@ -1,0 +1,36 @@
+@use '../../style/globals.scss' as globals;
+
+.inputStyle {
+    justify-self: center;
+    width: 90%;
+    padding-left: 40px;
+    
+
+
+    input {
+        color: globals.$color_white;
+        background-color: globals.$color_black;
+        border: none;
+        border-radius: 12px;
+        width: 80%;
+        font-size: large;
+        font-family: "Roboto", sans-serif;
+        padding: 10px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        position: relative;
+        height: 50px;
+    }
+
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        background-image: url("../../assets/calender.svg");
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        right: 25px;
+        top: 50%;
+        transform: translate(0, -50%);
+       align-self: center;
+    }
+
+}
