@@ -15,14 +15,16 @@
     width: 70%;
     margin: auto;
     box-sizing: border-box;
-
+background-color: globals.$color_black;
     color: globals.$color_white;
 
     h4{
+        margin-top: 2em;
         justify-self: center;
     }
 
     p{
+       
         justify-self: center;
     }
 }

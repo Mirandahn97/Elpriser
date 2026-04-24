@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import { Toggle } from '../Toggle/Toggle';
 import gear from '../../assets/gear.svg'
 import style from './Gear.module.scss'
 import circle from '../../assets/circle.svg'
@@ -17,9 +18,13 @@ const closeDialog = () => {
         <>
 
             <img className={style.gearStyle} src={gear} alt=""  onClick={openDialog}/>
-            <dialog id='settings'>
+            <dialog className={style.dialogStyle} id='settings' ref={dialogRef}>
                 <img src={circle} alt="" onClick={closeDialog}/>
-                <p>hej</p>
+                <h1>INDSTILLINGER</h1>
+                <div className={style.toggleDivStyle}>
+                <Toggle></Toggle>
+                <Toggle></Toggle>
+                </div>
             </dialog>
 
         </>
